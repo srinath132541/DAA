@@ -118,3 +118,25 @@ This practical involved implementing Kruskal’s Algorithm using a greedy approa
 Conclusion
 
 This experiment successfully demonstrated the application of Kruskal’s greedy strategy over alternative matrix-scanning procedures, showcasing how complex network routing operations can be resolved without exhaustive exponential scanning. By utilizing a optimized Disjoint Set architecture with path compression, the program avoids cyclic deadlocks efficiently, reducing component lookups to near-constant inverse Ackermann time complexity (\(\mathcal{O}(\alpha(V))\)). This practical provided valuable insights into structural edge array manipulation, dynamic component partitioning systems, quick-sort partitioning implementations, and cycle validation rules within graph-theory architectures.
+
+PRACTICAL-11
+
+Summary :
+
+This practical was used to implement and analyze the Floyd-Warshall algorithm for finding the shortest paths between all pairs of vertices in a weighted graph. Unlike single-source shortest path algorithms, it computes the shortest distances for every pair of nodes simultaneously using a dynamic programming approach.
+The algorithm initializes a distance matrix with the direct edge weights between vertices. It then systematically considers every vertex as an intermediate point and updates the shortest path between any two vertices if a shorter route exists through that intermediate vertex. (Best Case: O(V³), Average Case: O(V³), Worst Case: O(V³), Space Complexity: O(V²))
+
+Conclusion :
+
+From this practical, we learned how Dynamic Programming can solve all-pairs shortest path problems efficiently using a tabular approach. While the O(V³) time complexity makes it slower for very large sparse graphs, it is simple to implement, works well on dense graphs, and can effectively handle negative edge weights (as long as there are no negative weight cycles).
+
+PRACTICAL-12
+
+Summary :
+
+This practical was used to implement and analyze the Travelling Salesman Problem using Dynamic Programming and Bitmasking (Held-Karp algorithm). The objective of the problem is to find the shortest possible closed route that visits a given set of cities exactly once and returns to the starting city.
+Instead of checking every possible permutation using a brute-force approach, the algorithm uses bitmasking to track visited cities and memoization to store the minimum costs of already solved subproblems. This avoids redundant calculations and significantly optimizes the search process. (Best Case: O(N² · 2ᴺ), Average Case: O(N² · 2ᴺ), Worst Case: O(N² · 2ᴺ), Space Complexity: O(N · 2ᴺ))
+
+Conclusion :
+
+From this practical, we learned how combining Dynamic Programming with Bitmasking drastically reduces the execution time of NP-Hard optimization problems compared to a naive O(N!) brute-force solution. Although the exponential space and time growth still limits it to small-to-medium datasets, it guarantees an exact optimal solution for route-planning and scheduling problems.
